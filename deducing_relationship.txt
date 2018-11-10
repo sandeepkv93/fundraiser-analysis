@@ -3,3 +3,7 @@ There are NO rows where X32 > X33
 Also if for X32 null there is no X33 not null..
 
 So, we can assume X32 as Graduation Date and X33 is last alumini event date
+
+X24 ==> Racial information (unlikely bcoz lot of null values)
+
+37, 43, 44, 45, 46
