@@ -1,0 +1,5 @@
+X32 and X33 are date columns and
+There are NO rows where X32 > X33
+Also if for X32 null there is no X33 not null..
+
+So, we can assume X32 as Graduation Date and X33 is last alumini event date
